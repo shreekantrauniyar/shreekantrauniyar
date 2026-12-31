@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Alok
 
-<!--
-**shreekantrauniyar/shreekantrauniyar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build projects across web development, network analysis and macOS interfaces. My work spans real-time applications, data visualization and desktop experiments.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[NetraGraph](https://github.com/shreekantrauniyar/NetraGraph) — A synthetic-data network analysis demo using Python, NetworkX, Plotly and Streamlit.
+
+[chess_clone](https://github.com/shreekantrauniyar/chess_clone) — A real-time multiplayer chess application using Node.js, Express, Socket.IO and Chess.js.
+
+[DynamicIslandMac](https://github.com/shreekantrauniyar/DynamicIslandMac) — A SwiftUI and AppKit experiment for notched MacBooks.
+
+## Technologies in my projects
+
+Python, JavaScript, TypeScript and Swift · React, Node.js, Streamlit and NetworkX · SQLite
