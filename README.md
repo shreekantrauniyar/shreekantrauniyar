@@ -4,11 +4,11 @@ I build projects across web development, network analysis and macOS interfaces. 
 
 ## Selected projects
 
-[NetraGraph](https://github.com/shreekantrauniyar/NetraGraph) — A synthetic-data network analysis demo using Python, NetworkX, Plotly and Streamlit.
+[NetraGraph](https://github.com/shreekantrauniyar/NetraGraph-AI-Powered-Criminal-Network-Analysis-System) — A synthetic-data network analysis demo using Python, NetworkX, Plotly and Streamlit.
 
 [chess_clone](https://github.com/shreekantrauniyar/chess_clone) — A real-time multiplayer chess application using Node.js, Express, Socket.IO and Chess.js.
 
-[DynamicIslandMac](https://github.com/shreekantrauniyar/DynamicIslandMac) — A SwiftUI and AppKit experiment for notched MacBooks.
+[DynamicIslandMac](https://github.com/shreekantrauniyar/dynamic-island-mac) — A SwiftUI and AppKit experiment for notched MacBooks.
 
 ## Technologies in my projects
 
